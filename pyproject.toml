@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arc-agi-exploration"
+version = "0.1.0"
+description = "Observation-based graph exploration on public ARC-AGI-3 games"
+requires-python = ">=3.12"
+dependencies = ["arc-agi==0.9.10", "arcengine==0.9.3"]
+
+[project.scripts]
+arc-solver = "arc_solver.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
